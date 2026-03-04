@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A hero image for a medical website, showing a serene and hopeful scene.",
+      "imageUrl": "https://picsum.photos/seed/blood-donation/1200/600",
+      "imageHint": "medical donation"
+    }
+  ]
 }
